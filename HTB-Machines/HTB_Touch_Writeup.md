@@ -174,7 +174,7 @@ file:///C:/Users/KioskUser/Desktop/user.txt
 The user flag on this instance was:
 
 ```text
-f6e5559eb3fc6b0cd9e123fd79cb2103
+[REDACTED]
 ```
 
 ---
@@ -540,7 +540,7 @@ IDENTITY=NT AUTHORITY\SYSTEM
 PID=2076
 PROCESS=NexionPrinter
 ROOT_PATH=C:\Users\Administrator\Desktop\root.txt
-ROOT_FLAG=cec03eb20921d24a45e15297bea59381
+ROOT_FLAG=[REDACTED]
 ```
 
 This proves our DLL was executed by `NexionPrinter` as:
@@ -552,7 +552,7 @@ NT AUTHORITY\SYSTEM
 The root flag on this instance was:
 
 ```text
-cec03eb20921d24a45e15297bea59381
+[REDACTED]
 ```
 
 ---
@@ -647,12 +647,12 @@ Read root.txt
 
 ```text
 user.txt
-f6e5559eb3fc6b0cd9e123fd79cb2103
+[REDACTED]
 ```
 
 ```text
 root.txt
-cec03eb20921d24a45e15297bea59381
+[REDACTED]
 ```
 
 ---

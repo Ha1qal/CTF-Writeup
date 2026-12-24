@@ -712,7 +712,7 @@ cat root.txt
 Result:
 
 ```text
-747bbbf20941b7c14c1c58765d3f335f
+[REDACTED]
 ```
 
 Machine rooted.
