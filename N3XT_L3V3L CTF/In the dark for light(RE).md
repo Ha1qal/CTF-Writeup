@@ -29,7 +29,7 @@ strings -t x panel
    422c parviz_777
    4237 rufat_2
 ```
-run the program
+Run the program
 ```bash
 ✦ ❯ ./panel
 Enter agent code:parviz_777
@@ -43,4 +43,4 @@ OK! We defuse all bombs! Everything for Humanity!
 
 n3xt{parviz_777_1s_0ur_boss_and_freedom_1s_0ur_dest1nat1on!}
 ```
-flag:n3xt{parviz_777_1s_0ur_boss_and_freedom_1s_0ur_dest1nat1on!}
+Flag:n3xt{parviz_777_1s_0ur_boss_and_freedom_1s_0ur_dest1nat1on!}

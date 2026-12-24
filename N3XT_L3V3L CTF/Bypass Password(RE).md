@@ -1,26 +1,26 @@
 ![!\[alt text\](image.png)](<screenshots/bypass password.png>)
 
-step 1:analyze the file
+Step 1:analyze the file
 
-i open in ghidra but it seems there's no lead so i try to analyze using DIE and the binary file is compiled in python program
+I open in Ghidra but it seems there's no lead so I try to analyze using DIE and the binary file is compiled in python program
 
-step 2:extract 
+Step 2:extract
 
 ```powershell
 .\pyinstxtractor.py .\gatekeeper
 pycdas chall.pyc
 ```
 
-step 3:analyze the code
+Step 3:analyze the code
 
-further analyze it seems that the password is C0DE_1S_AW3S0ME so i run the binary and input the password and got the flag
+Further analyze it seems that the password is C0DE_1S_AW3S0ME so I run the binary and input the password and got the flag
 
 ```bash
 ✦ ❯ ./gatekeeper
 ==============================
       GATEKEEPER v1.0
 ==============================
-[?] Enter password to open the gate: C0DE_1S_AW3S0ME
+[] Enter password to open the gate: C0DE_1S_AW3S0ME
 [*] Verifying Stage 1...
 [+] Stage 1 passed!
 [*] Verifying Stage 2 (Anti-Debugging)...
@@ -36,4 +36,4 @@ further analyze it seems that the password is C0DE_1S_AW3S0ME so i run the binar
 
 Your Flag is: n3xt{C0DE_1S_CHALLE^GE}
 ```
-flag:n3xt{C0DE_1S_CHALLE^GE}
+Flag:n3xt{C0DE_1S_CHALLE^GE}

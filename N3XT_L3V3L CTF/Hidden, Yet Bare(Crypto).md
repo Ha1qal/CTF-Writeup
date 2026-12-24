@@ -42,4 +42,4 @@ m = (part1 * part2) % n
 plaintext = m.to_bytes((m.bit_length() + 7) // 8, 'big')
 print(plaintext.decode())
 ```
-flag:n3xt{c0mm0n_m0dulus_is_a_c0mm0n_mist4k3}
+Flag:n3xt{c0mm0n_m0dulus_is_a_c0mm0n_mist4k3}

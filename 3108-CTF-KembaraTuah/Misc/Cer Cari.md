@@ -1,6 +1,6 @@
 Soalan:
 Setiap negeri mempunyai tarikh penting. CerCari Tarikh penting bagi negeri Sabah.(with file)
-So when opened the file,theres a lot of Tarikh penting for sabah so I search google(chatgpt) for the tarikh penting for sabah  and found this Tarikh or year:
+So when opened the file, there's a lot of Tarikh penting for sabah so I search google(ChatGPT) for the tarikh penting for sabah and found this Tarikh or year:
 
 -1957:Independence Of Malaya.
 -1963 (Formation of Malaysia).

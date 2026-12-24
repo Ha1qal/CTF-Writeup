@@ -1,4 +1,4 @@
-this is cypto challenge that we need to guess the question given by the server so the solution is a script i create below
+This is cypto challenge that we need to guess the question given by the server so the solution is a script I create below
 
 ```python
 from pwn import remote

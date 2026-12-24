@@ -1,8 +1,8 @@
 Soalan:
 
-Balikkan proses penyulitan untuk mendedahkan bendera tersembunyi. Bolehkah anda menyahkod bendera dan menyelesaikan teka-teki? ~By GoogleTranslate :).
+Balikkan proses penyulitan untuk mendedahkan bendera tersembunyi. Bolehkah anda menyahkod bendera dan menyelesaikan teka-teki ~By GoogleTranslate :).
 
-Given the file .txt(key) and the coding file so I go to chatgpt to remake the code so that it can run smoothly.
+Given the file.txt(key) and the coding file so I go to ChatGPT to remake the code so that it can run smoothly.
 
 ![!\[alt text\](image.png)](../screenshots/kekacauanhuruf1.png)
 

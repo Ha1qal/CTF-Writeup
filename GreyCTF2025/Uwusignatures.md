@@ -13,8 +13,8 @@ The challenge implements a variant of **DSA (Digital Signature Algorithm)** with
 ## ✍️ Signature Format
 
 The server signs messages using the DSA-style signature:
-r = g^k mod p
-s = (H(m) - x*r) * k⁻¹ mod (p-1)
+R = g^k mod p
+S = (H(m) - x*r) * k⁻¹ mod (p-1)
 Where:
 - `H(m)` is the SHA-256 hash of the message (interpreted as an integer)
 - `g, p, y` are public DSA parameters
@@ -30,16 +30,16 @@ The server **leaks `k`** and allows you to obtain 2 signatures, but you must use
 We use the leaked `k` and two collected signatures to recover `x`.
 
 Given:
-s1 = (H(m1) - xr) * k⁻¹ mod (p-1)
-s2 = (H(m2) - xr) * k⁻¹ mod (p-1)
+S1 = (H(m1) - xr) * k⁻¹ mod (p-1)
+S2 = (H(m2) - xr) * k⁻¹ mod (p-1)
 
 Subtracting:
-s1 - s2 = (H(m1) - H(m2)) * k⁻¹ mod (p-1)
+S1 - s2 = (H(m1) - H(m2)) * k⁻¹ mod (p-1)
 → s_diff = h_diff * k⁻¹ mod (p-1)
 → k = h_diff * s_diff⁻¹ mod (p-1)
 
 Once `k` is known, plug back into the equation to solve for `x`:
-x = (H(m1) - s1*k) * r⁻¹ mod (p-1)
+X = (H(m1) - s1*k) * r⁻¹ mod (p-1)
 
 ## 🧪 Exploit Script
 
@@ -129,4 +129,4 @@ while True:
 
     ```
 
-    grey{h_h_H_h0wd_y0u_Do_tH4T_OMO}
+ grey{h_h_H_h0wd_y0u_Do_tH4T_OMO}

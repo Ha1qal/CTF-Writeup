@@ -40,23 +40,23 @@ Paste and run this whole block first to reinitialize everything:
 
 Once that's run, in your browser console you can now try:
 1. Check token ownership
-   ```js
+```js
    await nft.ownerOf(0);
    await nft.ownerOf(1);
    ```
 2. Mint again
-   ```js
+```js
    await (await setup.sedekah()).wait();
    await (await setup.sedekah()).wait();
    ```
 
 3. Approve Bank
-   ```js
+```js
    await (await nft.setApprovalForAll(bank.address, true)).wait();
    ```
 
 4. Try withdrawing token(s)
-   ```js
+```js
    await (await bank.withdraw([0])).wait();  // or try [1] or both if you own them
    ```
 
@@ -65,4 +65,4 @@ Once that's run, in your browser console you can now try:
    await setup.isSolved();
 ```
 
-prelim{pretty_simple_for_a_start}
+Prelim{pretty_simple_for_a_start}

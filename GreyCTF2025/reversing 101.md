@@ -20,21 +20,20 @@ Counts how many bytes it passed through.
 Output: The number of non-null bytes = string length.
 
 🔁 Equivalent libc Function
-strlen() — it does exactly what this function is doing.
+Strlen() — it does exactly what this function is doing.
 
 Function a is a manual reimplementation of strlen
 
-### 3.dissamble ghidra and go to main funtion:
+### 3.dissamble Ghidra and go to main funtion:
 Call Function a()
 
-
-iVar1 = a(&local_118);
-if (iVar1 == 0xf) {
+IVar1 = a(&local_118);
+If (iVar1 == 0xf) {
 Calls function a() with the input string.
 }
 Checks if the return value is 0xf (decimal 15).
 
-### 4.Function b 
+### 4.Function b
 ```bash
 (gdb) break b
 Note: breakpoints 1 and 2 also set at pc 0x40121f.
@@ -56,8 +55,8 @@ $1 = -4477118353284162001
 
 Let's convert it to unsigned 64-bit and also to hex:
 2^64 = 18446744073709551616
-unsigned_value = 18446744073709551616 - 4477118353284162001
-               = 13969625720425389615
+Unsigned_value = 18446744073709551616 - 4477118353284162001
+ = 13969625720425389615
 
 ### 5.Analyze the c function and it will come out as RC4 encryption.
 

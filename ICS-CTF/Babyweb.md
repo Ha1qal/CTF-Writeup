@@ -14,8 +14,8 @@ if (query.includes(key)) {
 }
 ```
 
-- The bodyParser.urlencoded({ extended: true }) setting allows for arrays in the form input (query[]=), not just strings.
-- That means if req.body.query is an array, it won't be blocked unless there's an element equal to "String".
+- The bodyParser. urlencoded({ extended: true }) setting allows for arrays in the form input (query[]=), not just strings.
+- That means if req. body. query is an array, it won't be blocked unless there's an element equal to "String".
 
 ```bash
 curl -X POST \

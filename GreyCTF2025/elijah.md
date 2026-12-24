@@ -39,4 +39,4 @@ int main() {
 #grey{1m_s0m3whaT_oF_4_c0mp3tit1vE_pR0gramm3R_mYsELF}
 ```
 
-run with the python file given and the c file we created to solve the math problem in the python file.
+Run with the python file given and the c file we created to solve the math problem in the python file.

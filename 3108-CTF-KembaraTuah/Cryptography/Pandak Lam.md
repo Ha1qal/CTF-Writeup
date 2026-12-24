@@ -5,4 +5,4 @@ The given file have some random sentence with random words all around and the fi
 
 ![pandak lam](<../screenshots/Pandak Lam.png>)
 
-So found the flag but the flag is like this 3108k3b4ngk1tanp4hl4v4n so I try to put it in flag format and the l4v4n=l4w4n in malay is lawan cause what the frick is lavan so the flag is correct.flag = 3108{k3b4ngk1tanp4hl4w4n}
+So found the flag but the flag is like this 3108k3b4ngk1tanp4hl4v4n so I try to put it in flag format and the l4v4n=l4w4n in malay is lawan cause what the frick is lavan so the flag is correct. flag = 3108{k3b4ngk1tanp4hl4w4n}

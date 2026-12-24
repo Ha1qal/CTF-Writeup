@@ -1,10 +1,10 @@
-given a crackmes.exe file so i decompile using ida because i used ghidra and it doesnt show any lead.
+Given a crackmes. exe file so I decompile using ida because I used Ghidra and it doesn't show any lead.
 
 ![ida](screenshots/ida.png)
 
 In the binary, we see several hardcoded DWORD and QWORD values that are used to reconstruct a 52-byte buffer. These constants are written into a buffer named Destination, which is later XORed with 0x7F to produce the final decrypted output. The DWORDs represent 4-byte chunks and the QWORDs represent 8-byte chunks. They are not pointers to strings, but rather literal data used in the decryption process — likely forming the flag or a message after XOR decryption.
 
-so heres the script do et the flag 
+So heres the script do et the flag
 ```python
 >>> from struct import pack
 >>> 

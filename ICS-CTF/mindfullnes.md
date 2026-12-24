@@ -1,4 +1,4 @@
-crypto challenge this is the solution script:
+Crypto challenge this is the solution script:
 
 ```python
 >>> from Crypto.Util.number import long_to_bytes

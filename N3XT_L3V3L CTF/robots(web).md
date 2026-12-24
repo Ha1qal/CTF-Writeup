@@ -8,4 +8,4 @@ Second part of flag
 
 ![!\[alt text\](image.png)](screenshots/second_part.png)
 
-flag:n3xt{dr4g_4nd_dr0p_h1j4ck3d_succ3ssfully}
+Flag:n3xt{dr4g_4nd_dr0p_h1j4ck3d_succ3ssfully}
